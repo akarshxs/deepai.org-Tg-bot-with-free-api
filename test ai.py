@@ -1,3 +1,4 @@
+#made with team xox and in the complete guidance of @akarshxs|api key provided by- @akarshxs (search on IG,TG)
 import telebot
 from telebot import types
 import requests
@@ -5,8 +6,8 @@ import os
 import random
 
 # Replace with your actual tokens
-TELEGRAM_BOT_TOKEN = '7718381415:AAFZbJkPhI-MptefAPZQlhnsI5U9M_mG8zU'
-DEEPAI_API_KEY = '2bf2e092-c34c-4ae3-b327-9125ef1ce0a7'        # Example: '2bf2e092-c34c-4ae3-b327-9125ef1ce0a7'
+TELEGRAM_BOT_TOKEN = 'bot token here'
+DEEPAI_API_KEY = '2bf2e092-c34c-4ae3-b327-9125ef1ce0a7'        
 
 bot = telebot.TeleBot(TELEGRAM_BOT_TOKEN)
 
@@ -128,3 +129,4 @@ def handle_text(message):
 print("Bot is running...")
 
 bot.infinity_polling()
+
