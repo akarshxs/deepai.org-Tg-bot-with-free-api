@@ -59,13 +59,6 @@ Whether you want to generate images from text prompts, remove backgrounds, upsca
 
 ## 🛠️ Installation and Setup
 
-1. **Clone the repository**
-
-   ```bash
-   git clone https://github.com/yourusername/deepai-telegram-bot.git
-   cd deepai-telegram-bot
-````
-
 2. **Create a Python virtual environment (optional but recommended)**
 
    ```bash
